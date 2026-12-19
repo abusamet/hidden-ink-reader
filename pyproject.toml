@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hidden-ink-reader"
+version = "0.1.0"
+description = "Read hidden handwritten messages from pen motion alone — trajectory DTW + GPT-6.3 Astra adapter"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+dependencies = []
+
+[project.scripts]
+hidden-ink-reader = "hidden_ink_reader.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
