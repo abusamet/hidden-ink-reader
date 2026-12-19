@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+  <rect width="1280" height="300" fill="#0A1F44"/>
+  <g font-family="sans-serif" font-size="21" fill="#FFFFFF" text-anchor="middle">
+    <rect x="30" y="105" width="200" height="90" rx="14" fill="#12306B" stroke="#C9A227" stroke-width="2"/>
+    <text x="130" y="145">Pen trajectory</text><text x="130" y="173" font-size="16" fill="#C9A227">JSON · CSV · landmarks</text>
+    <rect x="290" y="105" width="200" height="90" rx="14" fill="#12306B" stroke="#C9A227" stroke-width="2"/>
+    <text x="390" y="145">Stroke split</text><text x="390" y="173" font-size="16" fill="#C9A227">down · pressure · gaps</text>
+    <rect x="550" y="105" width="200" height="90" rx="14" fill="#12306B" stroke="#C9A227" stroke-width="2"/>
+    <text x="650" y="145">DTW letters</text><text x="650" y="173" font-size="16" fill="#C9A227">EN · Bangla · digits</text>
+    <rect x="810" y="105" width="200" height="90" rx="14" fill="#12306B" stroke="#C9A227" stroke-width="2"/>
+    <text x="910" y="145">Words</text><text x="910" y="173" font-size="16" fill="#C9A227">dictionary correction</text>
+    <rect x="1050" y="105" width="200" height="90" rx="14" fill="#C9A227"/>
+    <text x="1150" y="145" fill="#0A1F44" font-weight="bold">Message</text><text x="1150" y="173" font-size="16" fill="#0A1F44">+ confidence</text>
+    <g stroke="#C9A227" stroke-width="4"><path d="M230,150 L290,150"/><path d="M490,150 L550,150"/><path d="M750,150 L810,150"/><path d="M1010,150 L1050,150"/></g>
+    <text x="640" y="55" font-size="26" font-weight="bold">Hidden Ink Reader — architecture</text>
+    <text x="640" y="262" font-size="17" fill="#D7E0F2">Optional: frames + trajectory → GPT-6.3 Astra (consent-gated) · animated SVG replay · streaming</text>
+  </g>
+</svg>

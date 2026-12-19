@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0A1F44"/><stop offset="1" stop-color="#12306B"/>
+  </linearGradient></defs>
+  <rect width="1280" height="360" fill="url(#g)"/>
+  <rect x="0" y="344" width="1280" height="16" fill="#C9A227"/>
+  <path d="M120,250 C220,110 300,300 400,170 S600,90 700,210" fill="none" stroke="#C9A227" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 16"/>
+  <circle cx="700" cy="210" r="13" fill="#FFFFFF"/>
+  <text x="90" y="120" font-family="sans-serif" font-size="72" font-weight="bold" fill="#FFFFFF">Hidden Ink Reader</text>
+  <text x="94" y="172" font-family="sans-serif" font-size="30" fill="#C9A227">The pen moves. The ink is invisible. The message is read.</text>
+  <text x="94" y="312" font-family="sans-serif" font-size="22" fill="#D7E0F2">Trajectory DTW · Bangla + English · GPT-6.3 Astra adapter · by Abu Samet Ibna Haque</text>
+</svg>
